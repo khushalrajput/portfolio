@@ -1,4 +1,4 @@
-import{a as p}from"./chunk-UMFKZBYT.js";import"./chunk-MD5JED4R.js";import{a as s}from"./chunk-G4442JPE.js";import{N as i,Ra as r,kb as n,nb as a}from"./chunk-ZUNLPZLL.js";var l=class t{data=i(s);get code(){return`// app.config.ts \u2014 Developer Workspace Configuration
+import{a as p}from"./chunk-UMFKZBYT.js";import"./chunk-MD5JED4R.js";import{a as s}from"./chunk-PTHJ63QO.js";import{N as i,Ra as r,kb as n,nb as a}from"./chunk-ZUNLPZLL.js";var l=class t{data=i(s);get code(){return`// app.config.ts \u2014 Developer Workspace Configuration
 import { WorkspaceConfig } from '@khushal/portfolio';
 
 export const appConfig: WorkspaceConfig = {

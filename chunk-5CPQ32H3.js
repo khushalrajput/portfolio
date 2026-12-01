@@ -1,4 +1,4 @@
-import{a as p}from"./chunk-UMFKZBYT.js";import"./chunk-MD5JED4R.js";import{a as l}from"./chunk-G4442JPE.js";import{N as c,Ra as s,kb as d,nb as $}from"./chunk-ZUNLPZLL.js";var m=class r{data=c(l);get code(){let e=this.data.profile,i=this.data.skills.allSkills,t=o=>i.filter(n=>n.category===o).map(n=>`'${n.name}'`).join(", "),u=e.certifications.map(o=>`  '${o}',`).join(`
+import{a as p}from"./chunk-UMFKZBYT.js";import"./chunk-MD5JED4R.js";import{a as l}from"./chunk-PTHJ63QO.js";import{N as c,Ra as s,kb as d,nb as $}from"./chunk-ZUNLPZLL.js";var m=class r{data=c(l);get code(){let e=this.data.profile,i=this.data.skills.allSkills,t=o=>i.filter(n=>n.category===o).map(n=>`'${n.name}'`).join(", "),u=e.certifications.map(o=>`  '${o}',`).join(`
 `),g=e.recognition.map(o=>`  ('${o.title}',${" ".repeat(Math.max(1,34-o.title.length))}'${o.period}'),`).join(`
 `),a=e.education[0];return`// about-me.scss
 // ${e.name} \u2014 ${e.role} @ ${e.company}
