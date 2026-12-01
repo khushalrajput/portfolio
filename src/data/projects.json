@@ -5,7 +5,7 @@
     "stack": ["Angular 19", ".NET 9", "Azure AI Document Intelligence", "Power Automate", "SQL Server", "PrimeNG"],
     "description": "AI-powered platform ingesting vendor invoices (FTP/SFTP/OneDrive) through an Azure OCR pipeline to auto-extract structured data across multi-country operations.",
     "highlights": [
-      "Built self-learning correction loop — field errors captured as per-country trim patterns and auto-applied to future invoices",
+      "Built self-learning correction loop — field errors captured as per-country trim patterns and auto-applied to future invoices, progressively reducing manual edits",
       "Reduced manual data entry by ~40% across multi-country pharmaceutical operations"
     ]
   },

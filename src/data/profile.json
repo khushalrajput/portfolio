@@ -1,14 +1,15 @@
 {
   "name": "Khushal Singh Rajput",
-  "role": "Software Engineer",
+  "role": "Full Stack Developer",
   "company": "Bacancy",
   "location": "Ahmedabad, India",
   "email": "rajputkhushal31@gmail.com",
   "tagline": "Full Stack Developer · Angular · .NET Core",
-  "intro": "Software Engineer at Bacancy delivering enterprise production systems across pharma, govtech, and real estate using Angular and ASP.NET Core. Passionate about clean architecture, AI integration, and building tools that solve real problems.",
+  "intro": "Full Stack Developer at Bacancy with over 2 years building enterprise Angular and .NET systems for pharma, govtech, and real estate clients. Delivers Clean Architecture APIs and Angular 16–22 frontends, with AI integration (Azure AI, LLamaSharp), enterprise RBAC, and SonarQube-driven code quality.",
   "links": {
     "github": "https://github.com/khushalrajput",
-    "linkedin": "https://linkedin.com/in/khushalsinghrajput"
+    "linkedin": "https://linkedin.com/in/khushalsinghrajput",
+    "portfolio": "https://khushalrajput.github.io/portfolio"
   },
   "education": [
     {

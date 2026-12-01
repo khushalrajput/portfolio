@@ -1,7 +1,7 @@
 [
   {
     "id": "bacancy",
-    "role": "Software Engineer",
+    "role": "Full Stack Developer",
     "organization": "Bacancy",
     "period": "Jan 2024 – Present",
     "isCurrent": true,
@@ -44,7 +44,15 @@
         "message": "RBAC with org hierarchies",
         "description": "Engineered fine-grained RBAC with user-position-organization hierarchies, feature-level permissions, and audit logging.",
         "techStack": ["Angular", ".NET", "SQL Server"],
-        "impact": "Enterprise compliance achieved"
+        "impact": "Enterprise compliance with audit logging"
+      },
+      {
+        "hash": "y9z0a1b",
+        "type": "feat",
+        "message": "Internship → full-time (Jan – Jul 2024)",
+        "description": "Started as an intern on enterprise Angular and ASP.NET Core projects, contributing to production features before moving to a full-time role.",
+        "techStack": ["Angular", "ASP.NET Core"],
+        "impact": "Converted to full-time role"
       }
     ],
     "tags": [

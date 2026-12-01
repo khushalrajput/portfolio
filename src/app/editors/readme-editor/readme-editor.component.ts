@@ -20,7 +20,7 @@ import { TabItem } from '../../core/models/portfolio.models';
         <!-- Role badges -->
         <div class="role-badges">
           <span class="badge"><span class="badge-dot dot-green"></span>{{ data.profile.role }}</span>
-          <span class="badge"><span class="badge-dot dot-blue"></span>Full Stack Dev</span>
+          <span class="badge"><span class="badge-dot dot-blue"></span>AI Integration</span>
           <span class="badge"><span class="badge-dot dot-purple"></span>Angular · .NET</span>
           <span class="badge badge-accent"><span class="badge-dot dot-cyan"></span>&#64; {{ data.profile.company }}</span>
         </div>
@@ -32,19 +32,20 @@ import { TabItem } from '../../core/models/portfolio.models';
 
         <!-- Intro paragraph -->
         <p class="intro">
-          Software Engineer at
+          Full Stack Developer at
           <strong class="kw-accent">Bacancy</strong>
-          delivering enterprise production systems across
+          with over 2 years building enterprise
+          <strong class="kw-cyan">Angular</strong> and
+          <strong class="kw-cyan">.NET</strong>
+          systems for
           <strong class="kw-accent">pharma</strong>,
           <strong class="kw-accent">govtech</strong>, and
           <strong class="kw-accent">real estate</strong>
-          using
-          <strong class="kw-cyan">Angular</strong> and
-          <strong class="kw-cyan">ASP.NET Core</strong>.
-          Passionate about
-          <strong class="kw-accent">clean architecture</strong>,
-          <strong class="kw-accent">AI integration</strong>,
-          and building tools that solve real problems.
+          clients. Delivers
+          <strong class="kw-accent">Clean Architecture</strong> APIs and
+          <strong class="kw-cyan">Angular 16–22</strong> frontends, with
+          <strong class="kw-accent">AI integration</strong> (Azure AI, LLamaSharp),
+          enterprise RBAC and SonarQube-driven code quality.
         </p>
 
         <!-- Action buttons -->
@@ -61,7 +62,7 @@ import { TabItem } from '../../core/models/portfolio.models';
           <a [href]="'mailto:' + data.profile.email" class="action-btn btn-ghost">
             <span class="btn-icon">&#128231;</span> Contact
           </a>
-          <a href="khushal_resume_angular.pdf" download class="action-btn btn-ghost">
+          <a href="khushal_resume_fullstack.pdf" download class="action-btn btn-ghost">
             <span class="btn-icon">&#8615;</span> Resume
           </a>
         </div>

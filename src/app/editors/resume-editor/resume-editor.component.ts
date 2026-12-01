@@ -9,7 +9,7 @@ import { PortfolioDataService } from '../../core/services/portfolio-data.service
         <h2>{{ data.profile.name }}</h2>
         <p class="subtitle">{{ data.profile.role }} · {{ data.profile.company }}</p>
         <div class="resume-actions">
-          <a href="/assets/resume.pdf" download class="download-btn">
+          <a href="khushal_resume_fullstack.pdf" download class="download-btn">
             ⬇ Download Resume (PDF)
           </a>
         </div>
@@ -20,19 +20,25 @@ import { PortfolioDataService } from '../../core/services/portfolio-data.service
           <h3>Technical Skills</h3>
           <div class="skills-grid">
             <div class="skill-group">
-              <strong>Frontend:</strong> Angular 16–21, TypeScript, RxJS, Signals, PrimeNG, TailwindCSS
+              <strong>Frontend:</strong> Angular 16–22, TypeScript, JavaScript, RxJS, Angular Signals, PrimeNG, TailwindCSS, Bootstrap, HTML5/CSS3
             </div>
             <div class="skill-group">
-              <strong>Backend:</strong> C#, .NET 8/9/10, ASP.NET Core, EF Core, SignalR, MediatR
+              <strong>Backend:</strong> C#, .NET 8/9/10, ASP.NET Core, Web API, MVC, Minimal APIs, Entity Framework Core, EntityLite ORM, SignalR, MediatR
             </div>
             <div class="skill-group">
-              <strong>Architecture:</strong> Clean Architecture, CQRS, REST APIs, Microservices, RBAC
+              <strong>Architecture:</strong> Clean Architecture, CQRS, REST APIs, RBAC
             </div>
             <div class="skill-group">
-              <strong>Databases:</strong> SQL Server, PostgreSQL, SQLite
+              <strong>AI:</strong> Local LLM Integration (LLamaSharp)
             </div>
             <div class="skill-group">
-              <strong>DevOps:</strong> SonarQube, GitHub Actions, Azure
+              <strong>Databases:</strong> SQL Server, MySQL, PostgreSQL, SQLite
+            </div>
+            <div class="skill-group">
+              <strong>Development &amp; AI Tools:</strong> Git, GitHub, VS Code, Cursor, Claude Code, GitHub Copilot, Postman, Swagger / OpenAPI, SSMS, Visual Studio
+            </div>
+            <div class="skill-group">
+              <strong>Code Quality &amp; DevOps:</strong> SonarQube, GitHub Actions
             </div>
           </div>
         </section>

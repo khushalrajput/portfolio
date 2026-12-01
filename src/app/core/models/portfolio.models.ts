@@ -9,6 +9,7 @@ export interface Profile {
   links: {
     github: string;
     linkedin: string;
+    portfolio?: string;
   };
   education: Education[];
   certifications: string[];

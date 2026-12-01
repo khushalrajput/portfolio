@@ -244,8 +244,8 @@ export class MenuBarComponent {
 
   private downloadResume(): void {
     const link = document.createElement('a');
-    link.href = 'khushal_resume_angular.pdf';
-    link.download = 'khushal_resume_angular.pdf';
+    link.href = 'khushal_resume_fullstack.pdf';
+    link.download = 'khushal_resume_fullstack.pdf';
     link.click();
   }
 }

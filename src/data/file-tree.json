@@ -76,7 +76,7 @@
         "type": "file",
         "icon": "pdf",
         "fileExtension": "pdf",
-        "route": "__download__:khushal_resume_angular.pdf"
+        "route": "__download__:khushal_resume_fullstack.pdf"
       }
     ]
   }
